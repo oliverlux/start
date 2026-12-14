@@ -16,6 +16,12 @@ Design:
   - Icons:
     - Heroicons: https://heroicons.com/
     - SVGViewer: https://www.svgviewer.dev/
+
+Coding/Technik:
+  - IDE:
+    - OpenIdea: https://openidea.sh/en
+  - VM/Container:
+    - Unkernel (Linux in Browser mit WASM): https://unkernel.dev/
       
 Privat:
   - Loipen-Karten:
